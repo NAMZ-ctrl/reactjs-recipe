@@ -4,7 +4,7 @@ function Instructions(){
     return <>
         <div className="mt-4">
             <h2 className="text-3xl text-brown-800 font-bold">Instructions</h2>
-            <ol className="p-5 list-decimal marker:text-brown-800">
+            <ol className="p-5 list-decimal marker:text-brown-800 marker:mr-3">
                 <li className="leading-7 mb-2"><span className="font-bold">Beat the eggs</span>:  In a bowl, beat the eggs with a pinch of salt and pepper until they are
                 well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
                 <li className="leading-7 mb-2"><span className="font-bold">Heat the pan</span>:  Place a non-stick frying pan over medium heat and add butter or oil.</li>
